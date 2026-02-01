@@ -67,7 +67,7 @@ function sayYes() {
   const card = document.getElementById("card");
 
   card.innerHTML = `
-    <img src="images/yes.png" class="main-img" alt="Happy Valentine" />
+    <img src="images/qq.jpg" class="main-img" alt="Happy Valentine" />
     <h1>Yay!!! 💕🥰</h1>
     <p>I can’t wait to spend Valentine’s with you ❤️</p>
     <p>🌹🍫✨</p>
